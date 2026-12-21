@@ -1,0 +1,19 @@
+{
+  "name": "WorkSetu — Connecting Skills with Opportunities",
+  "short_name": "WorkSetu",
+  "description": "Multilingual workforce marketplace connecting skilled and unskilled workers with local customers, businesses, and contractors across Kerala and India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#2563EB",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "utilities", "productivity"]
+}

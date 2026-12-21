@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --ws-primary: #2563EB;
+    --ws-primary-hover: #1D4ED8;
+    --ws-navy: #0F172A;
+    --ws-green: #16A34A;
+    --ws-orange: #F97316;
+    --ws-bg: #F8FAFC;
+    --ws-card: #FFFFFF;
+    --ws-text-primary: #0F172A;
+    --ws-text-secondary: #64748B;
+    --ws-border: #E2E8F0;
+    --ws-error: #DC2626;
+    --ws-success-bg: #DCFCE7;
+    --ws-light-blue: #EFF6FF;
+  }
+
+  html {
+    font-family: 'Inter', 'Noto Sans Malayalam', 'Noto Sans Devanagari', 'Noto Sans Bengali', 'Noto Sans Oriya', 'Noto Sans Tamil', system-ui, sans-serif;
+    background-color: #F8FAFC;
+    color: #0F172A;
+    scroll-behavior: smooth;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #2563EB;
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .touch-target {
+    min-height: 48px;
+    min-width: 48px;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
